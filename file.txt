@@ -1,0 +1,3 @@
+git remote add origin https://github.com/gulimovjalol1999-bit/node-js-7-dars.git
+git branch -M main
+git push -u origin main

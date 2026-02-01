@@ -1,3 +1,12 @@
 [
-  
+    {
+        "id": "9026fd01-aa18-4518-8ab6-f8f8ea45caa9",
+        "title": "Lion",
+        "desc": "King of the jungle"
+    },
+    {
+        "id": "a7ebd21e-9459-4b0f-aa46-3ffc3fedd144",
+        "title": "Wolf",
+        "desc": "Large carnivore"
+    }
 ]

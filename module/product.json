@@ -1,0 +1,17 @@
+[
+    {
+        "id": "9f756d2d-40e2-4644-abc6-4fa9910acea2",
+        "title": "Macbook pro m5",
+        "desc": "Best laptop"
+    },
+    {
+        "id": "6dca7343-0e1e-42a7-bcfa-d27d08d5906e",
+        "title": "asus rog zephyrus",
+        "desc": "Best laptop"
+    },
+    {
+        "id": "fec4fcb8-e741-4f88-8f83-3997d1511757",
+        "title": "Lenovo legion pro 5",
+        "desc": "Best budget gaming laptop"
+    }
+]
